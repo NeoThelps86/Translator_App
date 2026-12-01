@@ -1,0 +1,16 @@
+{
+  "name": "Chinese Translator App",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": { "label": "Desktop (open this to see the app)", "onAutoForward": "notify" }
+  },
+  "containerEnv": { "DISPLAY": ":1" },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y python3-tk fonts-noto-cjk xclip mpg123 && pip install -r requirements.txt",
+  "customizations": {
+    "vscode": { "extensions": ["ms-python.python"] }
+  }
+}
