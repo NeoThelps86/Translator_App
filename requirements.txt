@@ -1,0 +1,8 @@
+requests
+pypinyin
+ToJyutping
+opencc-python-reimplemented
+deep-translator
+edge-tts
+jieba
+pillow

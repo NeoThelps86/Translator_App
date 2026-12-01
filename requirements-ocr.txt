@@ -1,0 +1,3 @@
+# Optional: offline Chinese OCR (more accurate, no internet needed).
+# If it will not install on your Python version the app falls back to an online OCR service.
+rapidocr-onnxruntime

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# PyInstaller output (build the .exe locally or attach it to a GitHub Release instead)
+build/
+dist/
+*.spec
+*.exe
+
+# App data / OCR temp files
+.hanzi_draw/
+ocr_tmp.png
